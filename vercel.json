@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "functions": {
+    "api/config_public.py": {
+      "maxDuration": 30
+    }
+  },
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/config_public" },
+    { "source": "/admin", "destination": "/admin.html" },
+    { "source": "/(.*)", "destination": "/$1" }
+  ]
+}
